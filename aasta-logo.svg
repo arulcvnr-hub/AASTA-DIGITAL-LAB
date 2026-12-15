@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 112" role="img" aria-labelledby="title">
+<title id="title">AASTA Digital Labs — Create. Automate. Grow.</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2864e8"/><stop offset="1" stop-color="#17c5d7"/></linearGradient></defs>
+<g transform="translate(8 8)" fill="none" stroke-linejoin="round">
+<path d="M42 82 79 12l37 70H99L79 43 59 82Z" stroke="url(#g)" stroke-width="8"/>
+<path d="M79 43v25M79 68l-20 10M79 68l20 10" stroke="#17c5d7" stroke-width="3"/>
+<circle cx="79" cy="12" r="5" fill="#2864e8"/><circle cx="59" cy="78" r="4" fill="#17c5d7"/><circle cx="99" cy="78" r="4" fill="#17c5d7"/><circle cx="79" cy="68" r="4" fill="#2864e8"/>
+</g>
+<text x="150" y="54" font-family="Manrope,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="3" fill="#101827">AASTA</text>
+<text x="152" y="78" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4" fill="#2864e8">DIGITAL LABS</text>
+<path d="M151 88h255" stroke="#dce4ef"/>
+<text x="152" y="103" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="2.1" fill="#64748b">CREATE. AUTOMATE. GROW.</text>
+</svg>

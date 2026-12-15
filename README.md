@@ -12,7 +12,6 @@ The website is built using HTML, CSS, and JavaScript for the frontend, with Pyth
 - **HTML5** – Website structure
 - **CSS3** – Styling and responsive design
 - **JavaScript** – Interactive functionality
-- **Python** – Backend development
 - **AI Tools** – Development assistance, code generation, and productivity
 
 ## Key Features
